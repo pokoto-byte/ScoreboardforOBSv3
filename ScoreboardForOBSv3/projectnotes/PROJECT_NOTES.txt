@@ -1,0 +1,306 @@
+PROJECT NOTES
+ 
+==================================================
+SOFTWARE
+==================================================
+ 
+scoreboard for OBS by Pokoto v3
+ 
+Language:
+English
+ 
+Technology:
+C# WinForms (.NET)
+ 
+==================================================
+MAIN WINDOW
+==================================================
+ 
+Width:
+360 px minimum
+ 
+Height:
+user configurable
+ 
+MATCH tab
+ 
+SETUP tab
+ 
+Teams section always visible
+ 
+All other sections collapsible
+ 
+==================================================
+MATCH TAB
+==================================================
+ 
+Teams & Score
+(always visible)
+ 
+Penalties
+(collapsible)
+ 
+Game Clock
+(collapsible)
+ 
+Intermission
+(collapsible)
+ 
+Function Buttons
+(collapsible)
+ 
+==================================================
+TEAMS & SCORE
+==================================================
+ 
+lblTeamLeft
+lblTeamRight
+ 
+pnlTeamColorLeft
+pnlTeamColorRight
+ 
+lblScoreLeft
+lblScoreRight
+ 
+btnGoalMinusLeft
+btnGoalPlusLeft
+ 
+btnGoalMinusRight
+btnGoalPlusRight
+ 
+==================================================
+PENALTY SLOTS
+==================================================
+ 
+LEFT1
+ 
+btnPenaltyAddLeft1
+btnPenDeleteLeft1
+ 
+lblPenaltyPlayerLeft1
+lblPenaltyTimerLeft1
+ 
+--------------------------------------------------
+ 
+LEFT2
+ 
+btnPenaltyAddLeft2
+btnPenDeleteLeft2
+ 
+lblPenaltyPlayerLeft2
+lblPenaltyTimerLeft2
+ 
+--------------------------------------------------
+ 
+RIGHT1
+ 
+btnPenaltyAddRight1
+btnPenDeleteRight1
+ 
+lblPenaltyPlayerRight1
+lblPenaltyTimerRight1
+ 
+--------------------------------------------------
+ 
+RIGHT2
+ 
+btnPenaltyAddRight2
+btnPenDeleteRight2
+ 
+lblPenaltyPlayerRight2
+lblPenaltyTimerRight2
+ 
+==================================================
+PENALTY RULES
+==================================================
+ 
+Default empty slot:
+ 
+Player = 00
+ 
+Time = 00:00
+ 
+PEN button:
+ 
+Open frmAddPenalty
+ 
+If slot already contains a penalty:
+reload player number
+reload remaining time
+ 
+DELETE button:
+ 
+Player = 00
+ 
+Time = 00:00
+ 
+Penalty expiration:
+ 
+Player = 00
+ 
+Time = 00:00
+ 
+==================================================
+ADD PENALTY FORM
+==================================================
+ 
+frmAddPenalty
+ 
+txtPlayerNumber
+ 
+cmbPenaltyType
+ 
+Values:
+ 
+NONE
+Minor Penalty
+Double Minor Penalty
+Major Penalty
+ 
+numMinutes
+numSeconds
+ 
+btnSave
+btnDelete
+btnCancel
+ 
+==================================================
+GAME CLOCK
+==================================================
+ 
+lblPeriod
+lblGameClock
+ 
+btnPeriodPlus
+ 
+btnMinutePlus
+btnMinuteMinus
+ 
+btnSecondPlus
+btnSecondMinus
+ 
+btnGameClockReset
+ 
+btnGameClockStartStop
+ 
+==================================================
+GAME CLOCK RULES
+==================================================
+ 
+START:
+ 
+Match clock countdown
+ 
+Penalty Left1 countdown
+Penalty Left2 countdown
+Penalty Right1 countdown
+Penalty Right2 countdown
+ 
+all at the same time
+ 
+STOP:
+ 
+everything stops
+ 
+RESET:
+ 
+reset to period duration configured in Setup
+ 
+==================================================
+PERIOD FORM
+==================================================
+ 
+frmSelectPeriod
+ 
+lblSelectPeriod
+ 
+cmbPeriod
+ 
+Values:
+ 
+1
+2
+3
+4
+5
+OT
+SO
+INT
+ 
+chkResetClock
+ 
+btnSave
+btnCancel
+ 
+==================================================
+PERIOD RULES
+==================================================
+ 
+Save:
+ 
+lblPeriod = selected value
+ 
+Examples:
+ 
+1
+2
+3
+4
+5
+OT
+SO
+INT
+ 
+If chkResetClock = checked
+ 
+Change period
++
+Reset match clock
+ 
+If chkResetClock = unchecked
+ 
+Change period only
+ 
+==================================================
+INTERMISSION
+==================================================
+ 
+Independent timer
+ 
+Does not affect:
+ 
+Game Clock
+Penalties
+ 
+When Intermission START is pressed:
+ 
+Only intermission timer runs
+ 
+==================================================
+FUNCTION BUTTONS
+==================================================
+ 
+12 function buttons
+ 
+Each button:
+ 
+launches configurable hotkey
+ 
+Associated text box:
+ 
+writes immediately into:
+ 
+txtf1.txt
+txtf2.txt
+...
+txtf12.txt
+ 
+==================================================
+TXT OUTPUT
+==================================================
+ 
+Existing TXT file names
+MUST NOT be changed
+ 
+OBS compatibility
+must remain 100%

@@ -1,0 +1,42 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Build results
+*.log
+
+# NuGet
+packages/
+*.nupkg
+
+# Rider
+.idea/
+
+# Rider/Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Publish
+publish/
+
+# Windows files
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+
+# Setup files
+setup.json
